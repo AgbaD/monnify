@@ -50,6 +50,7 @@ typings/
 # Optional npm cache directory
 .npm
 
+temp_auto_push.bat
 # Optional eslint cache
 .eslintcache
 
@@ -69,8 +70,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -102,3 +101,7 @@ dist
 
 # TernJS port file
 .tern-port
+.gitignore
+temp_interactive_push.bat
+branch_structure.json
+config.bat
